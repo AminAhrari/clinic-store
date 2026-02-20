@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="Custom.css">
+    <title>دارو خانه امید</title>
+</head>
+<body dir="rtl">
+
+<div style="text-align: center">
+    <p style="font-size: 40px; text-align: center; display: inline-block">به دارو خانه امید خوش آمدید</p>
+    <form action="LogIn.html" method="post" style=" display: inline-block; margin-right: 25px">
+        <input type="submit" value="ورود" class="button1" >
+    </form>
+</div>
+<hr/>
+<div style="display: flex; justify-content: center; align-items: center; height: 20vh;">
+<table style="text-align: center" class="Custom-Table">
+    <tr>
+        <td>اکوفاین یوروویتال</td>
+        <td><a href="https://www.digikala.com/product/dkp-9952752/%D9%82%D8%B1%D8%B5-%D8%A7%DA%A9%D9%88%D9%81%D8%A7%DB%8C%D9%86-%DB%8C%D9%88%D8%B1%D9%88%D9%88%DB%8C%D8%AA%D8%A7%D9%84-%D8%A8%D8%B3%D8%AA%D9%87-60-%D8%B9%D8%AF%D8%AF%DB%8C/?variant_id=49034413" target="_blank">بسته 60 عددی</a></td>
+    </tr>
+    <tr>
+        <td>کپسول ویتامین ای</td>
+        <td><a href="https://www.digikala.com/product/dkp-13364158/%DA%A9%D9%BE%D8%B3%D9%88%D9%84-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D8%A7%DB%8C-400-%D9%88%D8%A7%D8%AD%D8%AF-%DB%8C%D9%88%D8%B1%D9%88%D9%88%DB%8C%D8%AA%D8%A7%D9%84-%D8%A8%D8%B3%D8%AA%D9%87-40-%D8%B9%D8%AF%D8%AF%DB%8C/" target="_blank">بسته 40 عددی</a></td>
+    </tr>
+    <tr>
+        <td>قرص ید و فولیک اسید یوروویتال</td>
+        <td><a href="https://www.digikala.com/product/dkp-17188013/%D9%82%D8%B1%D8%B5-%DB%8C%D8%AF-%D9%88-%D9%81%D9%88%D9%84%DB%8C%DA%A9-%D8%A7%D8%B3%DB%8C%D8%AF-%DB%8C%D9%88%D8%B1%D9%88%D9%88%DB%8C%D8%AA%D8%A7%D9%84-%D8%A8%D8%B3%D8%AA%D9%87-60-%D8%B9%D8%AF%D8%AF%DB%8C/"target="_blank">بسته 60 عددی</a></td>
+    </tr>
+    <tr>
+        <td>قطره ب 12+ فولیک اسید و ویتامین ث</td>
+        <td><a href="https://www.digikala.com/product/dkp-12654301/%D9%82%D8%B7%D8%B1%D9%87-%D8%A8-12-%D9%81%D9%88%D9%84%DB%8C%DA%A9-%D8%A7%D8%B3%DB%8C%D8%AF-%D9%88-%D9%88%DB%8C%D8%AA%D8%A7%D9%85%DB%8C%D9%86-%D8%AB-%DB%8C%D9%88%D8%B1%D9%88%D9%88%DB%8C%D8%AA%D8%A7%D9%84-30-%D9%85%DB%8C%D9%84%DB%8C-%D9%84%DB%8C%D8%AA%D8%B1/?variant_id=74347900"target="_blank">30 میلی لیتر</a></td>
+    </tr>
+</table>
+</div>
+<hr/>
+<div id="validationBox" style="text-align: center">
+<form action="">
+    <input type="text" name="Searching" id="search" placeholder="کالای خود را سرچ کنید">
+    <input type="button" value="جستو جو" onclick="validate()" style="border-radius: 1px">
+</form>
+</div>
+
+<script>
+    function validate() {
+        const namelen = document.getElementById('search').value.length;
+        if (namelen === 0)
+            document.getElementById('validationBox').innerText='چیزی وارد نشده است';
+        else
+            window.location.href='https://www.digikala.com/search/?q='+encodeURI(document.getElementById('search').value);
+    }
+</script>
+
+</body>
+</html>
